@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /paintings-crud
+
+Sitemap: https://art.rbovetti.com/sitemap.xml

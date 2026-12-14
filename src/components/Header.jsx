@@ -85,7 +85,7 @@ const Header = () => {
         <div className="header-container">
           <nav className="category-nav">
             <Link
-              to="/?category=all"
+              to="/"
               className={`category-link ${isHomePage && activeCategory === 'all' ? 'active' : ''}`}
             >
               {t('allArtworks')}
